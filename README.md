@@ -12,11 +12,11 @@ I enjoy working on practical analytical projects that solve real-world problems 
 
 ## 🛠️ Technical Skills
 
-- **Microsoft Excel:** Data cleaning, Pivot Tables, data analysis and dashboards
+- **Microsoft Excel:** Data cleaning, X Lookup, Pivot Tables, data analysis and dashboards
 
-- **SQL (PostgreSQL):** Data querying, filtering, aggregation and analysis
+- **SQL (PostgreSQL):** Data querying, joins & views, filtering, aggregation and analysis
 
-- **Power BI:** Data visualisation, interactive dashboards and reporting
+- **Power BI:** Power Query, data visualisation, interactive dashboards and reporting
 
 - **Tableau:** Data visualisation and dashboard development
 
@@ -34,7 +34,7 @@ Analysed teenage mental health data, exploring stress, anxiety, depression and a
 
 Used SQL to explore retail sales records, investigate sales patterns, analyse transactions and extract meaningful business insights.
 
-### 3. Sales Dashboard – Power BI
+### 3. Sales Transaction Analysis – Power BI
 
 Developed an interactive sales dashboard to visualise sales performance, identify trends and communicate key business insights.
 
