@@ -1,6 +1,6 @@
 # Hi, I'm Samiat! 👋
 
-### Data Analyst | MSc Applied AI & Data Analytics | Automotive Engineering Graduate
+### Data Analyst | MSc Applied AI & Data Analytics (In Progress) | Automotive Engineering Graduate
 
 I'm a postgraduate student at the **University of Bradford**, pursuing an MSc in Applied Artificial Intelligence and Data Analytics, with a BEng background in Automotive Engineering.
 
